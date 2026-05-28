@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InstaHealthyMart | India's Trusted Chemical-Free Food Marketplace</title>
+  <meta name="description" content="Shop 100% certified pesticide-free, preservative-free packaged foods from India's premium organic brands. Clean ingredients, laboratory tested, and direct brand delivery.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons for modern UI buttons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Banner / Promo Bar -->
+  <div class="promo-bar">
+    <span>🌱 Free delivery on orders above ₹499! Use Code <strong>HEALTHY10</strong> for 10% off.</span>
+  </div>
+
+  <!-- Header Section -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+        <div class="logo-text">
+          <h1>InstaHealthyMart</h1>
+          <span>Chemical-Free Marketplace</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#catalog" class="nav-link active">Shop Foods</a></li>
+          <li><a href="#why-us" class="nav-link">Why Chemical-Free?</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <!-- Search and Quick Actions -->
+      <div class="header-actions">
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="search-input" placeholder="Search dry fruits, tea, granola...">
+        </div>
+        
+        <button class="cart-btn" id="open-cart-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner Section -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="badge-trust-hero">
+          <i class="fa-solid fa-circle-check"></i> 100% Lab Tested & Certified
+        </div>
+        <h2 class="hero-title">India's Trusted <span>Chemical-Free</span> Food Marketplace</h2>
+        <p class="hero-subtitle">
+          Say goodbye to hidden chemical preservatives, artificial colors, and synthetic pesticides. Discover curated, premium packaged foods direct from verified eco-conscious farms and brands.
+        </p>
+        <div class="hero-ctas">
+          <a href="#catalog" class="btn btn-primary btn-lg">Explore Catalog <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#why-us" class="btn btn-outline btn-lg">Learn Our Standards</a>
+        </div>
+        
+        <!-- Quick Stats Grid -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Chemical Free</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Premium Brands</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">20k+</span>
+            <span class="stat-label">Happy Indian Homes</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-image-wrapper">
+        <div class="blob-bg"></div>
+        <img src="assets/hero.png" alt="InstaHealthyMart Organic Selection" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Slider / Row -->
+  <section class="certifications-row" id="certifications">
+    <div class="container">
+      <h3 class="section-micro-title">OUR CERTIFICATION STANDARDS</h3>
+      <div class="cert-logos">
+        <div class="cert-logo">
+          <i class="fa-solid fa-award"></i>
+          <span>USDA Organic</span>
+        </div>
+        <div class="cert-logo">
+          <i class="fa-solid fa-clipboard-check"></i>
+          <span>Jaivik Bharat</span>
+        </div>
+        <div class="cert-logo">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>No Preservatives</span>
+        </div>
+        <div class="cert-logo">
+          <i class="fa-solid fa-vial-circle-check"></i>
+          <span>Lab Tested Pesticide Free</span>
+        </div>
+        <div class="cert-logo">
+          <i class="fa-solid fa-seedling"></i>
+          <span>Non-GMO Verified</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Marketplace Content -->
+  <main class="marketplace-container" id="catalog">
+    
+    <!-- Title and Filters Header -->
+    <div class="catalog-header">
+      <div class="catalog-title-wrapper">
+        <h2 class="section-title">Shop Chemical-Free Packaged Foods</h2>
+        <p class="section-subtitle">Filter through organic snacks, beverages, and grains certified for purity.</p>
+      </div>
+
+      <!-- Quick Toolbar (Search, Filter, Sort info mobile toggle) -->
+      <div class="catalog-toolbar">
+        <div class="filter-group">
+          <label for="category-filter"><i class="fa-solid fa-filter"></i> Category:</label>
+          <select id="category-filter" class="custom-select">
+            <option value="all">All Categories</option>
+            <option value="Breakfast & Cereals">Breakfast & Cereals</option>
+            <option value="Herbal Teas & Drinks">Herbal Teas & Drinks</option>
+            <option value="Nuts & Superfoods">Nuts & Superfoods</option>
+            <option value="Whole Grains">Whole Grains</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="brand-filter"><i class="fa-solid fa-tags"></i> Brand:</label>
+          <select id="brand-filter" class="custom-select">
+            <option value="all">All Brands</option>
+            <option value="Nature's Harvest">Nature's Harvest</option>
+            <option value="Fleur De Lune">Fleur De Lune</option>
+            <option value="Terra Harvest">Terra Harvest</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sort-select"><i class="fa-solid fa-sort-down"></i> Sort By:</label>
+          <select id="sort-select" class="custom-select">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Customer Rating</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Active Filters Display -->
+    <div id="active-filters-tags" class="active-filters-tags hidden">
+      <span>Active Filters:</span>
+      <div class="tags-container" id="tags-container"></div>
+      <button class="clear-filters-btn" id="clear-filters-btn">Clear All</button>
+    </div>
+
+    <!-- Product Grid & Sidebar Layout -->
+    <div class="products-layout">
+      <!-- Products Catalog Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered dynamically by app.js -->
+        <div class="skeleton-loader"></div>
+        <div class="skeleton-loader"></div>
+        <div class="skeleton-loader"></div>
+        <div class="skeleton-loader"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Why Choose Us / Quality Standards -->
+  <section class="why-us-section" id="why-us">
+    <div class="container">
+      <div class="why-header">
+        <span class="badge-accent">Our Purity Standards</span>
+        <h2 class="section-title">What Makes Our Foods Truly Healthy?</h2>
+        <p class="section-subtitle">Unlike ordinary marketplaces, every product on InstaHealthyMart must pass rigid verification checks.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-ban"></i></div>
+          <h3>Zero Synthetic Preservatives</h3>
+          <p>No Sulphites, BHA, BHT, or Sodium Benzoate. We focus entirely on freeze-dried, vacuum-sealed, or naturally cured longevity.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+          <h3>Zero Pesticide Residue</h3>
+          <p>Products are randomly selected and batch-tested in NABL-accredited labs to guarantee no harmful organophosphates or glyphosate.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>No Artificial Colors/Flavors</h3>
+          <p>No MSG, high-fructose corn syrup, or coal-tar dyes. Color and taste are 100% natural, as intended by nature.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-file-shield"></i></div>
+          <h3>Traceable Lab Reports</h3>
+          <p>We host complete batch testing reports directly on our page. Scan the product QR code to read its lab sheet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accordion FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="container-sm">
+      <h2 class="section-title text-center">Frequently Asked Questions</h2>
+      <p class="section-subtitle text-center">Got questions? We have answers about our products, testing, and delivery.</p>
+      
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>How do you verify if a brand is truly chemical-free?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Every brand applying to list on InstaHealthyMart must submit their raw material sources, organic certifications, and independent lab test reports from NABL-accredited labs. We also conduct random third-party sample testing from warehouse stocks every quarter to ensure ongoing compliance.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>What packaged food categories do you offer?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Currently, we offer organic cereals and breakfast granolas, whole grains and superfood seeds, chamomile and herbal wellness teas, and direct-farm mixed nuts. We are constantly reviewing and adding chemical-free brands in cold-pressed oils, spice blends, and baby food categories.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>How do you handle shipping and returns?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>We deliver across India to over 19,000 pin codes. Standard delivery takes 2–4 days in metro areas and 4–7 days in other locations. If a product package is damaged, or you receive an item near its expiration date, we offer a hassle-free 7-day refund or replacement policy.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>What are synthetic preservatives, and why are they dangerous?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-panel">
+            <p>Synthetic chemical preservatives (like BHA, BHT, Potassium Sorbate, and Sodium Benzoate) are used by mass-market commercial brands to extend shelf life for years. Regular consumption of these has been linked in clinical research to digestive issues, skin allergies, hyper-activity in children, and long-term cellular oxidative stress.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-out Shopping Cart Panel -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h2><i class="fa-solid fa-bag-shopping"></i> Your Basket</h2>
+      <button class="close-cart-btn" id="close-cart-btn" aria-label="Close Shopping Cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Cart Items List Container -->
+    <div class="cart-items" id="cart-items-list">
+      <!-- Dynamic list of items -->
+      <div class="empty-cart-state">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <p>Your basket is currently empty.</p>
+        <a href="#catalog" class="btn btn-primary" id="start-shopping-btn">Explore Catalog</a>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="cart-footer" id="cart-footer-summary">
+      <div class="coupon-wrapper">
+        <input type="text" id="coupon-code" placeholder="Enter coupon (e.g. HEALTHY10)">
+        <button id="apply-coupon-btn">Apply</button>
+      </div>
+      <div id="coupon-status-msg" class="coupon-status"></div>
+
+      <div class="price-summary-row">
+        <span>Cart Items:</span>
+        <span id="summary-subtotal">₹0</span>
+      </div>
+      <div class="price-summary-row">
+        <span>Shipping charges:</span>
+        <span id="summary-shipping">₹0</span>
+      </div>
+      <div class="price-summary-row discount-row hidden" id="discount-row">
+        <span>Discount (10%):</span>
+        <span id="summary-discount">-₹0</span>
+      </div>
+      <hr>
+      <div class="price-summary-row total-row">
+        <span>Grand Total:</span>
+        <span id="summary-total">₹0</span>
+      </div>
+
+      <button class="checkout-btn btn btn-primary w-100" id="checkout-trigger-btn">
+        Proceed to Checkout <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Details Quick View Modal -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-container">
+      <button class="modal-close" id="close-product-modal" aria-label="Close details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="product-modal-content" id="product-modal-content">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Checkout Stepper Modal -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal-container checkout-container">
+      <button class="modal-close" id="close-checkout-modal" aria-label="Close Checkout">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <!-- Checkout Stepper Progress Header -->
+      <div class="checkout-stepper">
+        <div class="step active" id="step-header-1">
+          <div class="step-num">1</div>
+          <div class="step-label">Shipping</div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" id="step-header-2">
+          <div class="step-num">2</div>
+          <div class="step-label">Payment</div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" id="step-header-3">
+          <div class="step-num">3</div>
+          <div class="step-label">Confirm</div>
+        </div>
+      </div>
+
+      <!-- Checkout Step 1: Shipping Details Form -->
+      <div class="checkout-step-panel active" id="checkout-step-1">
+        <h3 class="checkout-panel-title">Shipping Information</h3>
+        <form id="shipping-form" class="checkout-form">
+          <div class="form-row">
+            <div class="form-group col-6">
+              <label for="shipping-name">Full Name *</label>
+              <input type="text" id="shipping-name" required placeholder="Aarav Sharma">
+            </div>
+            <div class="form-group col-6">
+              <label for="shipping-phone">Phone Number *</label>
+              <input type="tel" id="shipping-phone" required pattern="^[6-9]\d{9}$" placeholder="9876543210">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="shipping-address">Delivery Address *</label>
+            <textarea id="shipping-address" required rows="3" placeholder="Flat No. 402, Green Meadows, outer Ring Road, HSR Layout"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group col-4">
+              <label for="shipping-city">City *</label>
+              <input type="text" id="shipping-city" required placeholder="Bengaluru">
+            </div>
+            <div class="form-group col-4">
+              <label for="shipping-state">State *</label>
+              <input type="text" id="shipping-state" required placeholder="Karnataka">
+            </div>
+            <div class="form-group col-4">
+              <label for="shipping-pincode">Pin Code *</label>
+              <input type="text" id="shipping-pincode" required pattern="^[1-9][0-9]{5}$" placeholder="560102">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary w-100 mt-20">Continue to Payment <i class="fa-solid fa-credit-card"></i></button>
+        </form>
+      </div>
+
+      <!-- Checkout Step 2: Payment Simulator -->
+      <div class="checkout-step-panel" id="checkout-step-2">
+        <h3 class="checkout-panel-title">Select Payment Method</h3>
+        <div class="payment-methods-grid">
+          <label class="payment-method-card active">
+            <input type="radio" name="payment-method" value="upi" checked>
+            <div class="pm-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <div class="pm-info">
+              <h4>UPI (GPay / PhonePe / Paytm)</h4>
+              <p>Instant verification via QR code</p>
+            </div>
+          </label>
+          <label class="payment-method-card">
+            <input type="radio" name="payment-method" value="card">
+            <div class="pm-icon"><i class="fa-regular fa-credit-card"></i></div>
+            <div class="pm-info">
+              <h4>Credit / Debit Card</h4>
+              <p>All Indian and international cards</p>
+            </div>
+          </label>
+          <label class="payment-method-card">
+            <input type="radio" name="payment-method" value="cod">
+            <div class="pm-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+            <div class="pm-info">
+              <h4>Cash On Delivery (COD)</h4>
+              <p>₹15 service fee applies</p>
+            </div>
+          </label>
+        </div>
+
+        <!-- Dynamic Payment Inputs (UPI Section) -->
+        <div id="payment-input-upi" class="payment-input-details">
+          <div class="qr-container">
+            <div class="qr-code-placeholder">
+              <i class="fa-solid fa-qrcode"></i>
+              <span>Scan QR to Pay</span>
+            </div>
+            <div class="qr-text">
+              <p>Scan using any UPI App</p>
+              <strong>instahealthymart@icici</strong>
+              <div class="amount-badge">Amount to Pay: <span id="payment-upi-amount">₹0</span></div>
+            </div>
+          </div>
+          <div class="form-group mt-15">
+            <label for="upi-id-input">Or enter your UPI ID</label>
+            <div class="input-inline">
+              <input type="text" id="upi-id-input" placeholder="username@upi">
+              <button class="btn btn-outline" id="verify-upi-btn">Verify</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Payment Inputs (Card Section) -->
+        <div id="payment-input-card" class="payment-input-details hidden">
+          <form id="card-payment-form">
+            <div class="form-group">
+              <label for="card-number">Card Number</label>
+              <input type="text" id="card-number" placeholder="4532 7182 9382 1029" pattern="\d{16}" maxlength="16">
+            </div>
+            <div class="form-row">
+              <div class="form-group col-6">
+                <label for="card-expiry">Expiry Date</label>
+                <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5">
+              </div>
+              <div class="form-group col-6">
+                <label for="card-cvv">CVV</label>
+                <input type="password" id="card-cvv" placeholder="***" pattern="\d{3}" maxlength="3">
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Dynamic Payment Inputs (COD Section) -->
+        <div id="payment-input-cod" class="payment-input-details hidden">
+          <div class="cod-notice">
+            <i class="fa-solid fa-circle-info"></i>
+            <p>Please pay the courier agent in cash or UPI at the time of delivery. A standard Cash Handling fee of ₹15 has been added to your total.</p>
+          </div>
+        </div>
+
+        <div class="checkout-footer-buttons">
+          <button class="btn btn-outline" id="back-to-step-1"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button class="btn btn-primary" id="pay-complete-btn">Complete Purchase <i class="fa-solid fa-circle-check"></i></button>
+        </div>
+      </div>
+
+      <!-- Checkout Step 3: Success Screen -->
+      <div class="checkout-step-panel text-center" id="checkout-step-3">
+        <div class="success-confetti-anchor"></div>
+        <div class="success-icon-badge">
+          <i class="fa-solid fa-circle-check animate-bounce"></i>
+        </div>
+        <h3 class="checkout-panel-title mt-10">Order Placed Successfully!</h3>
+        <p class="success-message">Thank you for shopping clean with us. Your body will thank you!</p>
+        
+        <div class="order-summary-box">
+          <div class="order-detail-line">
+            <span>Order Reference ID:</span>
+            <strong id="success-order-id">IHM-9281-71</strong>
+          </div>
+          <div class="order-detail-line">
+            <span>Ship To:</span>
+            <span id="success-shipping-name">Aarav Sharma</span>
+          </div>
+          <div class="order-detail-line">
+            <span>Estimated Delivery:</span>
+            <strong id="success-delivery-date" class="color-primary">Friday, May 31st</strong>
+          </div>
+          <div class="order-detail-line highlight">
+            <span>Amount Charged:</span>
+            <strong id="success-order-total">₹0</strong>
+          </div>
+        </div>
+        
+        <p class="info-note">A confirmation SMS and tracking link have been sent to your registered phone number.</p>
+        <button class="btn btn-primary mt-20" id="success-done-btn">Continue Shopping <i class="fa-solid fa-basket-shopping"></i></button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-col brand-col">
+        <a href="#" class="logo footer-logo">
+          <i class="fa-solid fa-leaf"></i>
+          <span>InstaHealthyMart</span>
+        </a>
+        <p class="footer-desc">
+          India's trusted marketplace for 100% chemical-free, lab-tested, and preservative-free packaged foods. Supporting honest organic brands and healthy Indian households.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore Foods</h4>
+        <ul>
+          <li><a href="#catalog" onclick="selectCategory('Breakfast & Cereals')">Organic Granolas</a></li>
+          <li><a href="#catalog" onclick="selectCategory('Herbal Teas & Drinks')">Chamomile & Green Teas</a></li>
+          <li><a href="#catalog" onclick="selectCategory('Nuts & Superfoods')">Dry Fruits & Seeds</a></li>
+          <li><a href="#catalog" onclick="selectCategory('Whole Grains')">Superfood Quinoa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Standards</h4>
+        <ul>
+          <li><a href="#why-us">Rigorous Lab Testing</a></li>
+          <li><a href="#certifications">USDA Organic Standards</a></li>
+          <li><a href="#why-us">Zero Artificial Colors</a></li>
+          <li><a href="#why-us">Preservative Ban-list</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h4>Contact Our Kitchen</h4>
+        <ul>
+          <li><i class="fa-solid fa-envelope"></i> support@instahealthymart.com</li>
+          <li><i class="fa-solid fa-phone"></i> +91 80 4918 2000 (Mon-Sat, 9AM-6PM)</li>
+          <li><i class="fa-solid fa-location-dot"></i> Ground Floor, EcoSpace Business Park, Bellandur, Bengaluru, KA - 560103</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p>&copy; 2026 InstaHealthyMart Private Limited. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Lab Reports Directory</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Confetti script source (local module logic in app.js or simple dynamic canvas) -->
+  <script src="app.js"></script>
+</body>
+</html>
